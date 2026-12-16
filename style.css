@@ -105,6 +105,12 @@ main {
   object-fit: contain;
 }
 
+/* Logo gry jest przy lewej krawędzi grafiki — na węższych kartach ucinamy
+   tylko prawą stronę. */
+.evolution-image {
+  object-position: left center;
+}
+
 /* PLACEHOLDER DLA COMING SOON */
 .placeholder-image {
   width: 100%;
